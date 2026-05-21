@@ -6,7 +6,7 @@
 
 ## Завдання 1 — Пошук максимального та мінімального елементів
 
-**Файл:** `task1.py`
+**Файл:** `hw02.py`
 
 Реалізація функції `find_min_max`, яка знаходить мінімальний та максимальний елементи масиву методом **«розділяй і володарюй»**.
 
@@ -27,7 +27,7 @@
 ### Приклад використання
 
 ```python
-from task1 import find_min_max
+from hw02 import find_min_max
 
 result = find_min_max([3, 1, 4, 1, 5, 9, 2, 6])
 print(result)  # (1, 9)
@@ -37,7 +37,7 @@ print(result)  # (1, 9)
 
 ## Завдання 2 — Оптимізація черги 3D-принтера
 
-**Файл:** `task2.py`
+**Файл:** `hw02.py`
 
 Програма для оптимізації черги завдань 3D-друку з урахуванням пріоритетів та технічних обмежень принтера на основі **жадібного алгоритму**.
 
@@ -60,7 +60,7 @@ print(result)  # (1, 9)
 ### Приклад використання
 
 ```python
-from task2 import optimize_printing
+from hw02 import optimize_printing
 
 jobs = [
     {"id": "M1", "volume": 100, "priority": 2, "print_time": 120},
@@ -88,14 +88,12 @@ print(result)
 
 ```
 goit-algo2-hw-02/
-├── task1.py      # Завдання 1: find_min_max
-├── task2.py      # Завдання 2: optimize_printing
+├── hw02.py       # Обидва завдання і тести
 └── README.md
 ```
 
 ## Запуск
 
 ```bash
-python task1.py
-python task2.py
+python hw02.py
 ```
